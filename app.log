@@ -1,0 +1,154 @@
+2026-03-23 20:43:23,907 | INFO | Inicio de la aplicación
+2026-03-23 20:43:24,023 | WARNING |  * Debugger is active!
+2026-03-23 20:43:24,027 | INFO |  * Debugger PIN: 294-755-853
+2026-03-23 20:50:41,714 | INFO | Inicio de la aplicación
+2026-03-23 20:50:41,896 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-23 20:50:41,896 | INFO | [33mPress CTRL+C to quit[0m
+2026-03-23 20:50:41,898 | INFO |  * Restarting with stat
+2026-03-23 20:50:43,421 | INFO | Inicio de la aplicación
+2026-03-23 20:50:43,664 | WARNING |  * Debugger is active!
+2026-03-23 20:50:43,675 | INFO |  * Debugger PIN: 294-755-853
+2026-03-24 19:09:48,445 | INFO |  * Detected change in 'C:\\Users\\Martin\\Documents\\UTL\\ING\\801\\SDAP\\Parcial 2\\Proyectos\\flask_auth_app\\project\\auth.py', reloading
+2026-03-24 19:09:48,614 | INFO |  * Restarting with stat
+2026-03-24 19:09:49,575 | INFO | Inicio de la aplicación
+2026-03-24 19:09:49,778 | WARNING |  * Debugger is active!
+2026-03-24 19:09:49,784 | INFO |  * Debugger PIN: 294-755-853
+2026-03-24 19:10:10,691 | INFO |  * Detected change in 'C:\\Users\\Martin\\Documents\\UTL\\ING\\801\\SDAP\\Parcial 2\\Proyectos\\flask_auth_app\\project\\auth.py', reloading
+2026-03-24 19:10:10,893 | INFO |  * Restarting with stat
+2026-03-24 19:10:11,674 | INFO | Inicio de la aplicación
+2026-03-24 19:10:11,776 | WARNING |  * Debugger is active!
+2026-03-24 19:10:11,779 | INFO |  * Debugger PIN: 294-755-853
+2026-03-24 19:10:36,248 | INFO | Cierre de sesión
+2026-03-24 19:10:36,248 | INFO | 127.0.0.1 - - [24/Mar/2026 19:10:36] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-24 19:10:36,263 | INFO | 127.0.0.1 - - [24/Mar/2026 19:10:36] "GET / HTTP/1.1" 200 -
+2026-03-24 19:10:48,030 | INFO | 127.0.0.1 - - [24/Mar/2026 19:10:48] "GET / HTTP/1.1" 200 -
+2026-03-24 19:11:00,590 | INFO | Inicio de la aplicación
+2026-03-24 19:11:00,679 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-24 19:11:00,679 | INFO | [33mPress CTRL+C to quit[0m
+2026-03-24 19:11:00,681 | INFO |  * Restarting with stat
+2026-03-24 19:11:01,472 | INFO | Inicio de la aplicación
+2026-03-24 19:11:01,553 | WARNING |  * Debugger is active!
+2026-03-24 19:11:01,556 | INFO |  * Debugger PIN: 294-755-853
+2026-03-24 19:11:11,939 | INFO | 127.0.0.1 - - [24/Mar/2026 19:11:11] "GET / HTTP/1.1" 200 -
+2026-03-24 19:11:29,735 | INFO | 127.0.0.1 - - [24/Mar/2026 19:11:29] "GET /security/login HTTP/1.1" 200 -
+2026-03-24 19:12:17,526 | WARNING | Intento de acceso fallido | email=admin@example.com
+2026-03-24 19:12:17,528 | INFO | 127.0.0.1 - - [24/Mar/2026 19:12:17] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-24 19:12:17,535 | INFO | 127.0.0.1 - - [24/Mar/2026 19:12:17] "GET /security/login HTTP/1.1" 200 -
+2026-03-24 19:12:30,756 | INFO | Acceso de usuario | id=2 | email=admin@example.com
+2026-03-24 19:12:30,757 | INFO | 127.0.0.1 - - [24/Mar/2026 19:12:30] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-24 19:12:30,771 | INFO | 127.0.0.1 - - [24/Mar/2026 19:12:30] "GET /profile HTTP/1.1" 200 -
+2026-03-24 19:19:33,945 | INFO | Inicio de la aplicación
+2026-03-24 19:19:34,188 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-24 19:19:34,188 | INFO | [33mPress CTRL+C to quit[0m
+2026-03-24 19:19:34,189 | INFO |  * Restarting with stat
+2026-03-24 19:19:34,759 | INFO | Inicio de la aplicación
+2026-03-24 19:19:34,813 | WARNING |  * Debugger is active!
+2026-03-24 19:19:34,815 | INFO |  * Debugger PIN: 294-755-853
+2026-03-24 19:19:47,956 | INFO | 127.0.0.1 - - [24/Mar/2026 19:19:47] "GET / HTTP/1.1" 200 -
+2026-03-24 19:19:47,984 | INFO | 127.0.0.1 - - [24/Mar/2026 19:19:47] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-24 19:19:54,276 | INFO | 127.0.0.1 - - [24/Mar/2026 19:19:54] "GET / HTTP/1.1" 200 -
+2026-03-24 19:19:56,148 | INFO | 127.0.0.1 - - [24/Mar/2026 19:19:56] "GET / HTTP/1.1" 200 -
+2026-03-24 19:19:56,400 | INFO | 127.0.0.1 - - [24/Mar/2026 19:19:56] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-03-24 19:21:13,233 | INFO | 127.0.0.1 - - [24/Mar/2026 19:21:13] "GET /security/login HTTP/1.1" 200 -
+2026-03-24 19:21:55,227 | INFO | Inicio de la aplicación
+2026-03-24 19:21:55,294 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-24 19:21:55,294 | INFO | [33mPress CTRL+C to quit[0m
+2026-03-24 19:21:55,295 | INFO |  * Restarting with stat
+2026-03-24 19:21:55,881 | INFO | Inicio de la aplicación
+2026-03-24 19:21:55,945 | WARNING |  * Debugger is active!
+2026-03-24 19:21:55,947 | INFO |  * Debugger PIN: 294-755-853
+2026-03-24 19:22:02,217 | INFO | 127.0.0.1 - - [24/Mar/2026 19:22:02] "GET / HTTP/1.1" 200 -
+2026-03-24 19:22:02,820 | INFO | 127.0.0.1 - - [24/Mar/2026 19:22:02] "GET / HTTP/1.1" 200 -
+2026-03-24 19:22:03,880 | INFO | 127.0.0.1 - - [24/Mar/2026 19:22:03] "GET / HTTP/1.1" 200 -
+2026-03-24 19:22:44,678 | INFO | 127.0.0.1 - - [24/Mar/2026 19:22:44] "GET /security/login HTTP/1.1" 200 -
+2026-03-24 19:22:53,664 | WARNING | Intento de acceso fallido | email=admin@example.com
+2026-03-24 19:22:53,666 | INFO | 127.0.0.1 - - [24/Mar/2026 19:22:53] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-24 19:22:53,671 | INFO | 127.0.0.1 - - [24/Mar/2026 19:22:53] "GET /security/login HTTP/1.1" 200 -
+2026-03-24 19:23:08,144 | INFO | Acceso de usuario | id=2 | email=admin@example.com
+2026-03-24 19:23:08,145 | INFO | 127.0.0.1 - - [24/Mar/2026 19:23:08] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-24 19:23:08,165 | INFO | 127.0.0.1 - - [24/Mar/2026 19:23:08] "GET /profile HTTP/1.1" 200 -
+2026-03-24 19:23:19,702 | INFO | Cierre de sesión
+2026-03-24 19:23:19,704 | INFO | 127.0.0.1 - - [24/Mar/2026 19:23:19] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-24 19:23:19,710 | INFO | 127.0.0.1 - - [24/Mar/2026 19:23:19] "GET / HTTP/1.1" 200 -
+2026-03-24 19:23:28,392 | INFO | 127.0.0.1 - - [24/Mar/2026 19:23:28] "GET /security/register HTTP/1.1" 200 -
+2026-03-24 19:23:39,274 | WARNING | Intento de registro duplicado | email=admin@example.com
+2026-03-24 19:23:39,275 | INFO | 127.0.0.1 - - [24/Mar/2026 19:23:39] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-24 19:23:39,284 | INFO | 127.0.0.1 - - [24/Mar/2026 19:23:39] "GET /security/register HTTP/1.1" 200 -
+2026-03-24 19:24:02,958 | INFO | Registro de nuevo usuario | id=4 | email=admin@ejemplo.com
+2026-03-24 19:24:02,958 | INFO | 127.0.0.1 - - [24/Mar/2026 19:24:02] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-24 19:24:02,963 | INFO | 127.0.0.1 - - [24/Mar/2026 19:24:02] "GET /security/login HTTP/1.1" 200 -
+2026-03-24 19:24:23,441 | INFO | Acceso de usuario | id=4 | email=admin@ejemplo.com
+2026-03-24 19:24:23,442 | INFO | 127.0.0.1 - - [24/Mar/2026 19:24:23] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-24 19:24:23,450 | INFO | 127.0.0.1 - - [24/Mar/2026 19:24:23] "[31m[1mGET /profile HTTP/1.1[0m" 403 -
+2026-03-24 19:25:48,879 | INFO |  * Detected change in 'C:\\Users\\Martin\\Documents\\UTL\\ING\\801\\SDAP\\Parcial 2\\Proyectos\\flask_auth_app\\project\\auth.py', reloading
+2026-03-24 19:25:48,976 | INFO |  * Restarting with stat
+2026-03-24 19:25:49,652 | INFO | Inicio de la aplicación
+2026-03-24 19:25:49,751 | WARNING |  * Debugger is active!
+2026-03-24 19:25:49,754 | INFO |  * Debugger PIN: 294-755-853
+2026-03-24 19:30:03,418 | INFO | Acceso de usuario | id=2 | email=admin@example.com
+2026-03-24 19:30:03,420 | INFO | 127.0.0.1 - - [24/Mar/2026 19:30:03] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-24 19:30:03,433 | INFO | 127.0.0.1 - - [24/Mar/2026 19:30:03] "GET /profile HTTP/1.1" 200 -
+2026-03-24 19:30:36,984 | INFO |  * Detected change in 'C:\\Users\\Martin\\Documents\\UTL\\ING\\801\\SDAP\\Parcial 2\\Proyectos\\flask_auth_app\\project\\auth.py', reloading
+2026-03-24 19:30:37,100 | INFO |  * Restarting with stat
+2026-03-24 19:30:37,849 | INFO | Inicio de la aplicación
+2026-03-24 19:30:37,929 | WARNING |  * Debugger is active!
+2026-03-24 19:30:37,931 | INFO |  * Debugger PIN: 294-755-853
+2026-03-24 19:30:39,301 | INFO | 127.0.0.1 - - [24/Mar/2026 19:30:39] "[35m[1mGET /security/logout HTTP/1.1[0m" 500 -
+2026-03-24 19:30:39,355 | INFO | 127.0.0.1 - - [24/Mar/2026 19:30:39] "GET /security/logout?__debugger__=yes&cmd=resource&f=debugger.js HTTP/1.1" 200 -
+2026-03-24 19:30:39,360 | INFO | 127.0.0.1 - - [24/Mar/2026 19:30:39] "GET /security/logout?__debugger__=yes&cmd=resource&f=style.css HTTP/1.1" 200 -
+2026-03-24 19:30:39,381 | INFO | 127.0.0.1 - - [24/Mar/2026 19:30:39] "GET /security/logout?__debugger__=yes&cmd=resource&f=console.png&s=kBLruikGUwzaHi3EZRcA HTTP/1.1" 200 -
+2026-03-24 19:30:39,391 | INFO | 127.0.0.1 - - [24/Mar/2026 19:30:39] "GET /security/logout?__debugger__=yes&cmd=resource&f=console.png HTTP/1.1" 200 -
+2026-03-24 19:30:53,930 | INFO | 127.0.0.1 - - [24/Mar/2026 19:30:53] "[32mGET /profile HTTP/1.1[0m" 302 -
+2026-03-24 19:30:54,066 | INFO | 127.0.0.1 - - [24/Mar/2026 19:30:54] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-24 19:30:56,442 | INFO | 127.0.0.1 - - [24/Mar/2026 19:30:56] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-24 19:30:57,307 | INFO | 127.0.0.1 - - [24/Mar/2026 19:30:57] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-24 19:31:32,833 | INFO |  * Detected change in 'C:\\Users\\Martin\\Documents\\UTL\\ING\\801\\SDAP\\Parcial 2\\Proyectos\\flask_auth_app\\project\\auth.py', reloading
+2026-03-24 19:31:32,934 | INFO |  * Restarting with stat
+2026-03-24 19:31:33,542 | INFO | Inicio de la aplicación
+2026-03-24 19:31:33,625 | WARNING |  * Debugger is active!
+2026-03-24 19:31:33,627 | INFO |  * Debugger PIN: 294-755-853
+2026-03-24 19:31:36,332 | INFO | Inicio de la aplicación
+2026-03-24 19:31:36,412 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-24 19:31:36,412 | INFO | [33mPress CTRL+C to quit[0m
+2026-03-24 19:31:36,413 | INFO |  * Restarting with stat
+2026-03-24 19:31:37,087 | INFO | Inicio de la aplicación
+2026-03-24 19:31:37,170 | WARNING |  * Debugger is active!
+2026-03-24 19:31:37,172 | INFO |  * Debugger PIN: 294-755-853
+2026-03-24 19:31:38,551 | INFO | 127.0.0.1 - - [24/Mar/2026 19:31:38] "GET /login?next=/profile HTTP/1.1" 200 -
+2026-03-24 19:31:45,399 | INFO | Acceso de usuario | id=2 | email=admin@example.com
+2026-03-24 19:31:45,401 | INFO | 127.0.0.1 - - [24/Mar/2026 19:31:45] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-24 19:31:45,413 | INFO | 127.0.0.1 - - [24/Mar/2026 19:31:45] "GET /profile HTTP/1.1" 200 -
+2026-03-24 19:31:46,840 | INFO | Cierre de sesión | id=2 | email=admin@example.com
+2026-03-24 19:31:46,840 | INFO | 127.0.0.1 - - [24/Mar/2026 19:31:46] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-24 19:31:46,847 | INFO | 127.0.0.1 - - [24/Mar/2026 19:31:46] "GET / HTTP/1.1" 200 -
+2026-03-24 19:34:14,714 | INFO | Inicio de la aplicación
+2026-03-24 19:34:14,774 | INFO | [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-03-24 19:34:14,774 | INFO | [33mPress CTRL+C to quit[0m
+2026-03-24 19:34:14,775 | INFO |  * Restarting with stat
+2026-03-24 19:34:15,340 | INFO | Inicio de la aplicación
+2026-03-24 19:34:15,391 | WARNING |  * Debugger is active!
+2026-03-24 19:34:15,393 | INFO |  * Debugger PIN: 294-755-853
+2026-03-24 19:34:19,824 | INFO | 127.0.0.1 - - [24/Mar/2026 19:34:19] "GET / HTTP/1.1" 200 -
+2026-03-24 19:34:57,908 | INFO | 127.0.0.1 - - [24/Mar/2026 19:34:57] "GET /security/login HTTP/1.1" 200 -
+2026-03-24 19:35:09,761 | WARNING | Intento de acceso fallido | email=admin@example.com
+2026-03-24 19:35:09,763 | INFO | 127.0.0.1 - - [24/Mar/2026 19:35:09] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-24 19:35:09,768 | INFO | 127.0.0.1 - - [24/Mar/2026 19:35:09] "GET /security/login HTTP/1.1" 200 -
+2026-03-24 19:35:21,408 | INFO | Acceso de usuario | id=2 | email=admin@example.com
+2026-03-24 19:35:21,409 | INFO | 127.0.0.1 - - [24/Mar/2026 19:35:21] "[32mPOST /security/login HTTP/1.1[0m" 302 -
+2026-03-24 19:35:21,423 | INFO | 127.0.0.1 - - [24/Mar/2026 19:35:21] "GET /profile HTTP/1.1" 200 -
+2026-03-24 19:35:28,353 | INFO | Cierre de sesión | id=2 | email=admin@example.com
+2026-03-24 19:35:28,354 | INFO | 127.0.0.1 - - [24/Mar/2026 19:35:28] "[32mGET /security/logout HTTP/1.1[0m" 302 -
+2026-03-24 19:35:28,361 | INFO | 127.0.0.1 - - [24/Mar/2026 19:35:28] "GET / HTTP/1.1" 200 -
+2026-03-24 19:35:34,337 | INFO | 127.0.0.1 - - [24/Mar/2026 19:35:34] "GET /security/register HTTP/1.1" 200 -
+2026-03-24 19:35:41,668 | WARNING | Intento de registro duplicado | email=admin@example.com
+2026-03-24 19:35:41,669 | INFO | 127.0.0.1 - - [24/Mar/2026 19:35:41] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-24 19:35:41,677 | INFO | 127.0.0.1 - - [24/Mar/2026 19:35:41] "GET /security/register HTTP/1.1" 200 -
+2026-03-24 19:35:59,069 | INFO | Registro de nuevo usuario | id=5 | email=admin@ejemplo.com
+2026-03-24 19:35:59,069 | INFO | 127.0.0.1 - - [24/Mar/2026 19:35:59] "[32mPOST /security/register HTTP/1.1[0m" 302 -
+2026-03-24 19:35:59,073 | INFO | 127.0.0.1 - - [24/Mar/2026 19:35:59] "GET /security/login HTTP/1.1" 200 -
